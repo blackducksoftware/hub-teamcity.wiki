@@ -15,8 +15,7 @@ Failure conditions based on the policy API support are now available:
 * The build passes even if the policy failure condition is not configured.
 
 ### Issues Fixed
-* Addressed an issue wherein project scan failure conditions now wait for the Bill of Materials to be
-* updated.
+* Addressed an issue wherein project scan failure conditions now wait for the Bill of Materials to be updated.
 * Addressed an issue wherein duplicate scan targets were not validated.
 * Addressed an issue wherein TeamCity builds were failing if the target already existed.
 * If an authenticated proxy server has been configured, then all communications from the plugin to Black Duck Hub are now done through the authenticated proxy server.
