@@ -6,10 +6,8 @@ Official Black Duck documentation:
 ## Release Notes:
 
 ### 1.4.1
-*New Features
-** The level of logging is now configurable.
-*Issues Fixed
-** Login credentials are now encrypted in the Artifact build.properties files.
+* The level of logging is now configurable.
+* Login credentials are now encrypted in the Artifact build.properties files.
 
 ### 1.4.0
 
