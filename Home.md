@@ -6,8 +6,19 @@ https://github.com/blackducksoftware/integration-all
 ## Release Notes:
 
 ### 1.4.1
+
+### New Features
 * The level of logging is now configurable.
+
+### Issues Fixed
 * Login credentials are now encrypted in the Artifact build.properties files.
+* Risk counts containing more than four digits are now fully visible.
+* The risk report is now generated when a build is failed due to policy violations. If the build fails
+before the report has finished publishing, then the report is not generated.
+* In the Add Build Failure Condition options, there is now an option for product-specific build
+failure conditions.
+* Labels in the Risk Report UI are now updated.
+
 
 ### 1.4.0
 
