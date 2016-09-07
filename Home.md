@@ -7,7 +7,7 @@ https://github.com/blackducksoftware/integration-all
 
 ### 1.4.2
 
-Issues Resolved
+## **Issues Resolved**
 * Failure conditions now work as expected.
 * The build number is now treated as a string instead of an integer.
 * The Risk report now shows which components violate a policy.
