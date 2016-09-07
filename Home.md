@@ -5,6 +5,17 @@ https://github.com/blackducksoftware/integration-all
 
 ## Release Notes:
 
+### 1.4.2
+
+*Issues Resolved
+* Failure conditions now work as expected.
+* The build number is now treated as a string instead of an integer.
+* The Risk report now shows which components violate a policy.
+* The CLI now requires an environment variable for the password.
+* When using Firefox version 45.x and clicking Save Configuration, you are now directed to a Save status dialog box.
+* When using Firefox versions 44.x and 45.x, clicking Test Connection now displays a status dialog box containing a Close button.
+
+
 ### 1.4.1
 
 ### New Features
