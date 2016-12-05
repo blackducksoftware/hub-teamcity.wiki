@@ -5,14 +5,14 @@ https://github.com/blackducksoftware/integration-all
 
 ## Release Notes:
 
-### 2.0.0
+## 2.0.0
 
 * Addressed an issue wherein a target scan path containing a space in the name would fail the build.
 * Changing the TeamCity server path no longer causes the Hub test connection to fail.
 
-### 1.4.2
+## 1.4.2
 
-## **Issues Resolved**
+### **Issues Resolved**
 * Failure conditions now work as expected.
 * The build number is now treated as a string instead of an integer.
 * The Risk report now shows which components violate a policy.
@@ -21,7 +21,7 @@ https://github.com/blackducksoftware/integration-all
 * When using Firefox versions 44.x and 45.x, clicking Test Connection now displays a status dialog box containing a Close button.
 
 
-### 1.4.1
+## 1.4.1
 
 ### New Features
 * The level of logging is now configurable.
@@ -36,7 +36,7 @@ failure conditions.
 * Labels in the Risk Report UI are now updated.
 
 
-### 1.4.0
+## 1.4.0
 
 ### New Features
 Failure conditions based on the policy API support are now available:
