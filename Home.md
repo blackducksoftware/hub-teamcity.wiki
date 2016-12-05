@@ -5,6 +5,11 @@ https://github.com/blackducksoftware/integration-all
 
 ## Release Notes:
 
+### 2.0.0
+
+* Addressed an issue wherein a target scan path containing a space in the name would fail the build.
+* Changing the TeamCity server path no longer causes the Hub test connection to fail.
+
 ### 1.4.2
 
 ## **Issues Resolved**
