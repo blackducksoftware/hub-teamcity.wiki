@@ -5,9 +5,17 @@ https://github.com/blackducksoftware/integration-all
 
 ## Release Notes:
 
+## 3.0.0
+
+* You can now delete log files for successful scans.
+* You can now scan within or outside of your defined workspace.
+* Added support for code location alias.
+* Added support for Hub Common 5.4.1.
+* You can now specify directories to exclude during scans.
+
 ## 2.0.0
 
-* Addressed an issue wherein a target scan path containing a space in the name would fail the build.
+* Addressed an issue wherein a target scan path containing a space in the name fails the build.
 * Changing the TeamCity server path no longer causes the Hub test connection to fail.
 
 ## 1.4.2
